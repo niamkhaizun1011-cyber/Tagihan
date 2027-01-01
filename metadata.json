@@ -1,0 +1,6 @@
+{
+  "name": "Rekap Tagihan Faktur",
+  "description": "Filter daftar tagihan faktur Excel berdasarkan rentang tanggal, kelompokkan per pelanggan dengan subtotal otomatis, dan unduh kembali sebagai file Excel terformat.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}

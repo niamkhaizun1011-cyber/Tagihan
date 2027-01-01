@@ -1,0 +1,67 @@
+@import "tailwindcss";
+
+@theme {
+  --font-sans: "Plus Jakarta Sans", ui-sans-serif, system-ui, sans-serif;
+  --font-mono: "IBM Plex Mono", ui-monospace, SFMono-Regular, monospace;
+}
+
+:root {
+  --canvas: #f3f5f3;
+  --surface: #ffffff;
+  --surface-subtle: #f8faf8;
+  --ink: #17201b;
+  --ink-muted: #526058;
+  --border: #d8dfda;
+  --border-grid: #c9d1cc;
+  --excel-green: #61a824;
+  --excel-green-dark: #4c8719;
+  --excel-green-soft: #eef6e7;
+}
+
+html,
+body {
+  background-color: var(--canvas);
+  color: var(--ink);
+  font-family: var(--font-sans);
+  -webkit-font-smoothing: antialiased;
+  overflow-x: hidden;
+}
+
+.tabular-nums {
+  font-variant-numeric: tabular-nums;
+}
+
+/* Custom print layout matching the Excel screenshot cleanly */
+@media print {
+  @page {
+    size: portrait;
+    margin: 12mm;
+  }
+
+  body {
+    background: #ffffff !important;
+    color: #000000 !important;
+  }
+
+  .no-print {
+    display: none !important;
+  }
+
+  .print-only-sheet {
+    border: none !important;
+    box-shadow: none !important;
+    padding: 0 !important;
+    margin: 0 !important;
+    max-width: 100% !important;
+  }
+
+  .table-zoom-stage {
+    zoom: 1 !important;
+  }
+
+  .excel-banner-print {
+    background-color: #61a824 !important;
+    -webkit-print-color-adjust: exact !important;
+    print-color-adjust: exact !important;
+  }
+}
